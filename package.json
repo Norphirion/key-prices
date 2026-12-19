@@ -1,0 +1,19 @@
+{
+  "name": "key-prices",
+  "version": "0.1.0",
+  "description": "Shows Instant Gaming prices in the Steam store and wishlist",
+  "type": "module",
+  "author": "Norphirion",
+  "license": "MIT",
+  "scripts": {
+    "dev": "starlight watch",
+    "prebuild": "node -e \"require('fs').mkdirSync('dist',{recursive:true})\"",
+    "build": "starlight pack --release --of dist",
+    "typecheck": "tsc --noEmit -p . && tsc --noEmit -p tsconfig.frontend.json",
+    "prepare": "starlight lsp"
+  },
+  "devDependencies": {
+    "@steambrew/starlight": "1.1.7",
+    "typescript": "5.9.3"
+  }
+}

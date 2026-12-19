@@ -1,0 +1,21 @@
+[plugin]
+id = "key-prices"
+name = "Key Prices"
+version = "0.1.0"
+author = "Norphirion"
+description = "Shows the Instant Gaming price of a game next to Steam's, on store pages and in your wishlist."
+
+[backend]
+entry = "backend/main.lua"
+sources = ["backend/**/*.lua"]
+
+[frontend]
+entry = "frontend/index.ts"
+
+[webkit]
+entry = "webkit/index.ts"
+
+[dev]
+# No hot restart after a local build: on a running Steam it can leave the client
+# stuck. Quit Steam, copy the packed plugin, start Steam again.
+auto_restart = false
